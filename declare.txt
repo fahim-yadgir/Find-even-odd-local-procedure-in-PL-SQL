@@ -1,0 +1,16 @@
+declare
+n number := 5;
+procedure even_odd(n in number)
+is
+begin
+if mod(n,2)=0 then
+dbms_output.put_line('number is even' || n);
+else
+dbms_output.put_line('number is odd' || n);
+end if;
+end;
+
+begin
+even_odd(n);
+end;
+/
